@@ -40,3 +40,7 @@ instalador-*.zip
 /verificador-integridade/launcher/publish/
 /verificador-integridade/launcher/payload.zip
 /verificador-integridade/launcher/payload.sha256
+
+# Gravacoes locais brutas sem censura (NUNCA publicar)
+imagens_doc/explorer_RX6j350ApA.gif
+imagens_doc/Auditoria_origem.gif

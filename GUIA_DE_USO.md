@@ -122,9 +122,23 @@ Ao finalizar a captura, a pasta de destino passa a conter:
 
 ## 4. Conferência do Resultado e Verificação de Integridade
 
-A animação abaixo mostra o fluxo completo pós-captura: abertura do `index.html`, inspeção do `whatsapp.html` offline e validação criptográfica tanto no modo **Integridade Local** quanto no modo **Integridade Público** com o `integridade-verifier.exe` v1.4.2.
+As animações curtas abaixo mostram cada etapa pós-captura separadamente (navegador offline, geração do histórico no Verificador Local, conferência via `integridade.html` e conferência pública via `integridade-verifier.exe`):
 
-![Conferência do índice, visualização offline do chat e auditoria local/pública no Verificador de Integridade](imagens_doc/edit/resultado_e_verificador-integridade.gif)
+1. **Navegador offline (`index.html`, `whatsapp.html` e modal de anexos):**
+
+![1. Abertura offline da captura no navegador](imagens_doc/edit/resultado_1_navegador.gif)
+
+2. **Verificador Local gerando e copiando o histórico:**
+
+![2. Verificador de Integridade gerando o histórico](imagens_doc/edit/resultado_2_verificador_historico.gif)
+
+3. **Verificação pelo relatório HTML (`integridade.html`):**
+
+![3. Conferência pelo verificador HTML](imagens_doc/edit/resultado_3_verificador_html.gif)
+
+4. **Verificação pelo executável (`integridade-verifier.exe` em `Integridade Público`):**
+
+![4. Conferência pelo verificador executável](imagens_doc/edit/resultado_4_verificador_executavel.gif)
 
 ### 4.1. Navegar pela captura offline
 
@@ -164,7 +178,9 @@ Use o modo **Auditoria de origem...** (disponível na tela inicial do **Verifica
 
 > **Importante — Cadeia de confiança:** Antes de executar o `integridade-verifier.exe` (ou `.jar`) presente na pasta de captura, o auditor **DEVE conferir o hash SHA-256 do binário do verificador** contra o valor oficial publicado no GitHub / [CHECKSUMS.md](CHECKSUMS.md). Como o driver SQLite oficial (`sqlite-jdbc-3.41.2.2.jar`) está embutido diretamente no binário verificado e o verificador jamais carrega JARs externos de pastas de evidência, a verificação do hash do verificador autentica toda a execução por transitividade.
 
-![Demonstração da Auditoria de Origem no Verificador de Integridade 1.5.9](imagens_doc/edit/Auditoria_origem.gif)
+![Auditoria de Origem — Parte 1: Seleção e validação da pasta Avilla](imagens_doc/edit/resultado_Auditoria_origem_1_selecao.gif)
+
+![Auditoria de Origem — Parte 2: Execução e resultado final](imagens_doc/edit/resultado_Auditoria_origem_2_resultado.gif)
 
 1. Na tela inicial do `integridade-verifier.exe` (ou `.jar`), clique em **Auditoria de origem...**.
 2. Informe a **Pasta de origem** (contendo os arquivos Avilla obrigatórios) e, se desejar correlação completa com o caso original, a **Pasta do caso (opcional)**.
