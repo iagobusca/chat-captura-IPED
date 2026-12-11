@@ -16,33 +16,13 @@ Plugin/customização em Java para o **IPED 4.3.1** que captura intervalos de me
 
 ## Demonstração do Resultado e Verificador de Integridade
 
-Os fluxos abaixo foram divididos em animações curtas para facilitar a visualização e revisão de cada etapa:
+Veja abaixo uma prévia da abertura offline no navegador (`index.html`, `whatsapp.html` e modal de anexos) e do resultado da **Auditoria de Origem** (para ver todas as etapas completas em GIFs curtos — incluindo geração de histórico, conferência via `integridade.html` e `integridade-verifier.exe` — acesse o [GUIA_DE_USO.md](GUIA_DE_USO.md)):
 
-1. **Abertura offline no navegador (`index.html`, `whatsapp.html` e modal de anexos):**
+![Demonstração do resultado offline da captura no navegador](imagens_doc/edit/resultado_1_navegador.gif)
 
-![1. Abertura offline da captura no navegador](imagens_doc/edit/resultado_1_navegador.gif)
+Veja também a **Auditoria de Origem** (`v2.8.11-beta` / **Verificador `1.5.9`**) validando a extração Avilla (`Hashs.txt`, `Hashs.avilla`, `report.pdf`, `msgstore.db`) contra as capturas geradas:
 
-2. **Verificador de Integridade (`Integridade Local`) gerando e copiando o histórico:**
-
-![2. Verificador de Integridade gerando o histórico](imagens_doc/edit/resultado_2_verificador_historico.gif)
-
-3. **Conferência pelo relatório HTML (`integridade.html`):**
-
-![3. Conferência pelo verificador HTML](imagens_doc/edit/resultado_3_verificador_html.gif)
-
-4. **Conferência pelo executável (`integridade-verifier.exe` em `Integridade Público`):**
-
-![4. Conferência pelo verificador executável](imagens_doc/edit/resultado_4_verificador_executavel.gif)
-
-Veja também o fluxo da **Auditoria de Origem** (`v2.8.11-beta` / **Verificador `1.5.9`**) conferindo a extração Avilla (`Hashs.txt`, `Hashs.avilla`, `report.pdf`, `msgstore.db`) contra as capturas geradas:
-
-1. **Seleção da pasta de origem Avilla e validação prévia:**
-
-![Auditoria de Origem — Parte 1: Seleção e validação da pasta Avilla](imagens_doc/edit/resultado_Auditoria_origem_1_selecao.gif)
-
-2. **Execução das etapas (`1/9..9/9`), resultado `VÁLIDO` e geração de `auditoria-origem.txt`:**
-
-![Auditoria de Origem — Parte 2: Execução e resultado final](imagens_doc/edit/resultado_Auditoria_origem_2_resultado.gif)
+![Demonstração da Auditoria de Origem — Execução e resultado VÁLIDO](imagens_doc/edit/resultado_Auditoria_origem_2_resultado.gif)
 
 > **Cadeia de confiança (Auditoria de Origem e Verificação Offline):** Antes de executar o `integridade-verifier.exe` ou `integridade-verifier.jar` distribuído dentro de uma pasta de captura (evidência), o auditor **DEVE conferir o hash SHA-256 do verificador** contra o valor oficial publicado no GitHub / [CHECKSUMS.md](CHECKSUMS.md). O driver SQLite oficial (`sqlite-jdbc-3.41.2.2.jar`, SHA-256 pinado `0CDAB410...`) está embutido diretamente no binário do verificador (nenhum `.jar` externo é buscado ou carregado de pastas de evidência), garantindo confiança por transitividade.
 
