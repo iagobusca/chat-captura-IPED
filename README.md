@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="imagens_doc/logo.png" alt="Chat Captura IPED" width="140" />
+  <img src="imagens_doc/social-preview.png" alt="Chat Captura IPED" width="640" />
 </p>
 
 # Chat Captura IPED
