@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="imagens_doc/logo.png" alt="Chat Captura IPED" width="140" />
+</p>
+
 # Chat Captura IPED
 
 Plugin/customização em Java para o **IPED 4.3.1** que captura intervalos de mensagens de chats no viewer HTML, gerando pacote offline auditável (`html-message-v1`) acompanhado pelo **Verificador de Integridade** criptográfico independente (JAR Java 8+ e executável Windows x64 autocontido).
